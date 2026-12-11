@@ -13,14 +13,31 @@ I am building practical cybersecurity skills, with an interest in defensive secu
 
 ## Technical Knowledge
 
-- **IT Support** · Technical support, computer maintenance, and assistance with educational platforms.
-- **Cybersecurity** · Cybersecurity fundamentals, information security fundamentals, and ethical hacking fundamentals.
-- **Programming and Tools** · Python, SQL, HTML, CSS, Flask, GitHub, SonarCloud, and Visual Studio Code.
-- **Data Analytics and Productivity** · Microsoft Power BI and Microsoft Office.
+### IT Support & Security
 
-![Python](https://img.shields.io/badge/Python-163755?style=flat&logo=python&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-263449?style=flat&logo=github&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-16556B?style=flat&logo=flask&logoColor=white)
+![IT Support](https://img.shields.io/badge/IT%20Support-243B50?style=flat-square)
+![Computer Maintenance](https://img.shields.io/badge/Computer%20Maintenance-243B50?style=flat-square)
+![Cybersecurity Fundamentals](https://img.shields.io/badge/Cybersecurity%20Fundamentals-243B50?style=flat-square)
+![Ethical Hacking Fundamentals](https://img.shields.io/badge/Ethical%20Hacking%20Fundamentals-243B50?style=flat-square)
+
+### Programming & Databases
+
+![Python](https://img.shields.io/badge/Python-243B50?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-243B50?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-243B50?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-243B50?style=flat-square&logo=css&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-243B50?style=flat-square&logo=flask&logoColor=white)
+
+### Development Tools
+
+![GitHub](https://img.shields.io/badge/GitHub-243B50?style=flat-square&logo=github&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-243B50?style=flat-square&logo=visualstudiocode&logoColor=white)
+![SonarCloud](https://img.shields.io/badge/SonarCloud-243B50?style=flat-square&logo=sonarqubecloud&logoColor=white)
+
+### Data Analytics & Productivity
+
+![Microsoft Power BI](https://img.shields.io/badge/Microsoft%20Power%20BI-243B50?style=flat-square&logo=powerbi&logoColor=white)
+![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-243B50?style=flat-square&logo=microsoftoffice&logoColor=white)
 
 ## Education
 
@@ -37,7 +54,7 @@ Universidad Católica Santo Toribio de Mogrovejo (USAT) · Peru
 | Power BI Intensive Course · Training course | IDAT |
 | Aptis English B2 · Language proficiency assessment | British Council |
 
-## Current Learning Focus
+## Currently Learning
 
 - Networking fundamentals and Linux and Windows security
 - Blue team fundamentals, security monitoring, and SIEM fundamentals
@@ -49,4 +66,4 @@ Currently developing practical projects in cybersecurity, networking, and IT inf
 
 ## Connect with Me
 
-[LinkedIn · Angel Pupuche Rodas](https://www.linkedin.com/in/angel-pupuche-rodas)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-174D68?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angel-pupuche-rodas)
